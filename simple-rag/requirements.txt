@@ -1,0 +1,26 @@
+# --- Web framework / ASGI server ---
+fastapi>=0.111
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9     # required by FastAPI for multipart file uploads
+
+# --- Request/response validation ---
+pydantic>=2.7
+
+# --- Local LLM + embedding runtime (official Ollama client) ---
+ollama>=0.2
+
+# --- Vector database ---
+chromadb>=0.5
+
+# --- Document parsing ---
+pypdf>=4.3                  # PDF text extraction
+python-docx>=1.1            # DOCX text extraction (import name: docx)
+
+# --- Environment configuration ---
+python-dotenv>=1.0
+
+# --- HTTP client (FastAPI TestClient + integration tests) ---
+httpx>=0.27
+
+# --- Testing ---
+pytest>=8.2

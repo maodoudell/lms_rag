@@ -1,0 +1,12 @@
+Students can join a class using a class code
+or QR code provided by their teacher.
+
+Students can view subjects, lessons, homework,
+assessments, and scores.
+
+When a teacher assigns homework, students
+can submit their answers through the LMS.
+
+Parents can review submitted homework.
+They can approve homework or request the
+student to redo it.

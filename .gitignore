@@ -1,0 +1,40 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ── Virtual environment ────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Environment secrets ────────────────────────────────────────────────────────
+.env
+!.env.example
+
+# ── Runtime data (keep folder, ignore contents) ────────────────────────────────
+simple-rag/chroma_db/*
+!simple-rag/chroma_db/.gitkeep
+simple-rag/documents/*
+!simple-rag/documents/.gitkeep
+
+# ── Node ──────────────────────────────────────────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+
+# ── Caches ────────────────────────────────────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Editor / IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db

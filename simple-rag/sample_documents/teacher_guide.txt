@@ -1,0 +1,11 @@
+Teachers can create and manage classes.
+
+Each class contains subjects and lessons.
+
+Teachers can create assessments, including
+quizzes and homework.
+
+Teachers can review student submissions.
+
+Teachers can monitor student performance
+and assessment scores.
